@@ -25,8 +25,6 @@ From Android kernels and device trees up to AI agents and web apps, all self-hos
 | 📱 | [**BypassCharging**](https://github.com/fakhrads/android_packages_apps_BypassCharging) | Rootless bypass-charging QS tile on Lineage Health |
 | 📱 | [**JamesDSPManager**](https://github.com/fakhrads/JamesDSPManager) | JamesDSP Magisk/KernelSU module with AIDL audio HAL support |
 | 📱 | [**RootJamesDSP**](https://github.com/fakhrads/RootJamesDSP) | Root app that drives the JamesDSP module |
-| 🤖 | [**agentic-core**](https://github.com/fakhrads/agentic-core) | Autonomous agent daemon: planner/executor loop, pgvector memory, playbooks, TUI |
-| 🤖 | [**Caduceus**](https://github.com/fakhrads/vania-ui) | Mission control for [Hermes Agent](https://github.com/NousResearch/hermes-agent): memory explorer, knowledge graph, telemetry |
 | ⛓️ | [**qorvum**](https://github.com/fakhrads/qorvum) | Permissioned **post-quantum** chain in Rust: Dilithium3, Kyber-1024 PQ-TLS, HotStuff BFT |
 | ⛓️ | [**qorvum-explorer**](https://github.com/fakhrads/qorvum-explorer) | Real-time node console: blocks, contracts, PKI, P2P topology, API playground |
 | ⛓️ | [**chain-sdk**](https://github.com/fakhrads/qorvum/tree/main/crates/chain-sdk) | Write Qorvum contracts in Rust or Go, run natively or as WASM |
