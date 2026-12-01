@@ -18,42 +18,19 @@ From Android kernels and device trees up to AI agents and web apps, all self-hos
 
 ## 🚀 What I'm building
 
-### 📱 Android & AOSP · POCO F7 (`onyx`)
-
-Unofficial **Evolution X 17 (Android 17)** builds, plus the device bring-up and system apps behind them.
-
-| Project | What it is |
-|---|---|
-| [**fakhrads-builds**](https://github.com/fakhrads/fakhrads-builds) | Release hub: changelogs, flashing guide, credits |
-| [**android_device_xiaomi_onyx**](https://github.com/fakhrads/android_device_xiaomi_onyx) | Device tree for Snapdragon 8s Gen 4 (sm8735) |
-| [**hyperkitchen**](https://github.com/fakhrads/hyperkitchen) | Electron ROM kitchen for HyperOS CN: unpack, debloat, patch, repack |
-| [**BypassCharging**](https://github.com/fakhrads/android_packages_apps_BypassCharging) | Rootless bypass-charging QS tile on Lineage Health |
-| [**LunarisDolby**](https://github.com/fakhrads/android_packages_apps_LunarisDolby) | Dolby Atmos app in Compose: live EQ curve, per-app profiles, presets |
-| [**JamesDSPManager**](https://github.com/fakhrads/JamesDSPManager) | JamesDSP Magisk/KernelSU module with AIDL audio HAL support |
-| [**RootJamesDSP**](https://github.com/fakhrads/RootJamesDSP) | Root app that drives the JamesDSP module |
-
-### 🤖 AI agents
-
-| Project | What it is |
-|---|---|
-| [**agentic-core**](https://github.com/fakhrads/agentic-core) | Autonomous agent daemon: planner/executor loop, pgvector memory, playbooks, TUI |
-| [**Caduceus**](https://github.com/fakhrads/vania-ui) | Mission control for [Hermes Agent](https://github.com/NousResearch/hermes-agent): memory explorer, knowledge graph, telemetry |
-
-### ⛓️ Blockchain · Qorvum
-
-| Project | What it is |
-|---|---|
-| [**qorvum**](https://github.com/fakhrads/qorvum) | Permissioned **post-quantum** chain in Rust: Dilithium3, Kyber-1024 PQ-TLS, HotStuff BFT |
-| [**qorvum-explorer**](https://github.com/fakhrads/qorvum-explorer) | Real-time node console: blocks, contracts, PKI, P2P topology, API playground |
-| [**chain-sdk**](https://github.com/fakhrads/qorvum/tree/main/crates/chain-sdk) | Write Qorvum contracts in Rust or Go, run natively or as WASM |
-
-### 🛠️ Web & tools
-
-| Project | What it is |
-|---|---|
-| [**tools-website**](https://github.com/fakhrads/tools-website) | 17 dev tools in one Next.js app: JWT, regex, SQL, cron, HTTP, hashes and more |
-
-> 🔒 Also closed-source: a modular ERP with hybrid POS, a passkey/WebAuthn identity service, and multi-tenant SaaS.
+| | Project | What it is |
+|:-:|---|---|
+| 📱 | [**fakhrads-builds**](https://github.com/fakhrads/fakhrads-builds) | Evolution X 17 (Android 17) builds for the POCO F7: changelogs, flashing guide, credits |
+| 📱 | [**hyperkitchen**](https://github.com/fakhrads/hyperkitchen) | Electron ROM kitchen for HyperOS CN: unpack, debloat, patch, repack |
+| 📱 | [**BypassCharging**](https://github.com/fakhrads/android_packages_apps_BypassCharging) | Rootless bypass-charging QS tile on Lineage Health |
+| 📱 | [**JamesDSPManager**](https://github.com/fakhrads/JamesDSPManager) | JamesDSP Magisk/KernelSU module with AIDL audio HAL support |
+| 📱 | [**RootJamesDSP**](https://github.com/fakhrads/RootJamesDSP) | Root app that drives the JamesDSP module |
+| 🤖 | [**agentic-core**](https://github.com/fakhrads/agentic-core) | Autonomous agent daemon: planner/executor loop, pgvector memory, playbooks, TUI |
+| 🤖 | [**Caduceus**](https://github.com/fakhrads/vania-ui) | Mission control for [Hermes Agent](https://github.com/NousResearch/hermes-agent): memory explorer, knowledge graph, telemetry |
+| ⛓️ | [**qorvum**](https://github.com/fakhrads/qorvum) | Permissioned **post-quantum** chain in Rust: Dilithium3, Kyber-1024 PQ-TLS, HotStuff BFT |
+| ⛓️ | [**qorvum-explorer**](https://github.com/fakhrads/qorvum-explorer) | Real-time node console: blocks, contracts, PKI, P2P topology, API playground |
+| ⛓️ | [**chain-sdk**](https://github.com/fakhrads/qorvum/tree/main/crates/chain-sdk) | Write Qorvum contracts in Rust or Go, run natively or as WASM |
+| 🛠️ | [**tools-website**](https://github.com/fakhrads/tools-website) | 17 dev tools in one Next.js app: JWT, regex, SQL, cron, HTTP, hashes and more |
 
 ---
 
